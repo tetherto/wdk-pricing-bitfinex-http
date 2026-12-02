@@ -59,7 +59,7 @@
     ]
   },
   "dependencies": {
-    "@tetherto/wdk-pricing-provider": "1.0.0-beta.5",
+    "@tetherto/wdk-pricing-provider": "1.0.0-beta.11",
     "axios": "1.20.0",
     "bare-wdk-runtime": "^3.0.2"
   },
